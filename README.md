@@ -1,5 +1,10 @@
 # SpriteForge Editor
 
+<p>
+<img src="docs/tileset-card.png" width="48.3%" alt="The tileset editor card in a Claude chat: a grass and dirt Wang tileset painted on a small test map, with its base texture">
+<img src="docs/editor-card.png" width="49.6%" alt="The pixel editor card in a Claude chat: a 24x24 treasure chest with pencil, eraser, fill and its palette">
+</p>
+
 SpriteForge's free pixel editor and tileset editor, inside Claude. Hand-edit a sprite, an animation or
 a Wang autotile tileset right in the conversation, then hand the result back to Claude, who can write it
 into your project's files. No account needed.
@@ -48,6 +53,8 @@ re-derives every edge tile you haven't drawn on by hand (Wang sets, also preview
 isometric, and 49-tile platformer sets). Claude can give you an edit link for the browser instead.
 
 ## In Claude Code
+
+<img src="docs/claude-code-pane.png" width="360" align="right" alt="The pixel editor pane beside a Claude Code conversation in the desktop app, editing a 20x16 slime">
 
 Two panes open beside the conversation, and Claude can open them for you with a file or with art it
 drafted. Neither uploads anything. For the browser Edit studio, ask Claude for an edit link
